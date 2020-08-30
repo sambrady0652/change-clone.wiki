@@ -2,26 +2,27 @@
 
 ## API Routes
 
-| Route                  | Method | Description |
-| ---------------------- | ------ | ----------- |
-| /users                 | GET    |
-|                        | POST   |
-| /users/:id             | GET    |
-|                        | PATCH  |
-|                        | DELETE |
-| /pettions              | GET    |
-|                        | POST   |
-| petitions/:id          | GET    |
-|                        | PATCH  |
-|                        | DELETE |
-| petitions/:id/comments | GET    |
-|                        | POST   |
-| comments/:id           | DELETE |
-| petitions/:id/updates  | GET    |
-|                        | POST   |
-| updates/:id            | GET    |
-|                        | PATCH  |
-|                        | DELETE |
-
+| Route                  | Method | Description                           |
+| ---------------------- | ------ | ------------------------------------- |
+| /users                 | POST   | User sign up action                   |
+| /users/:id             | GET    | User page                             |
+|                        | PATCH  | Editing user details                  |
+|                        | DELETE | Deleting your account                 |
+| /users/signin          | POST   | Sign in                               |
+| /pettions              | GET    | List all petitions, filter from there |
+|                        | POST   | Create a new petition                 |
+| petitions/:id          | GET    | Show petition details                 |
+|                        | PATCH  | Edit petition details                 |
+|                        | DELETE | Delete petition                       |
+| petitions/:id/comments | GET    | Load the comments on a petition       |
+|                        | POST   | Add a comment to a petition           |
+| comments/:id           | DELETE | Delete a comment                      |
+| petitions/:id/updates  | GET    | Get all the updates for a petition    |
+|                        | POST   | Create an update for a petition       |
+| updates/:id            | GET    | Read a petition update                |
+|                        | PATCH  | Edit a petition update                |
+|                        | DELETE | Delete an update                      |
+| update/:id/comments    | GET    | Load the comments on an update        |
+|                        | POST   | Add a comment to an update            |
 
 ## Front End Routes
