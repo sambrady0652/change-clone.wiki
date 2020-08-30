@@ -34,6 +34,7 @@
 | /                             | Home page, list featured petitions and victories                                                        |
 | /start-a-petition             | Form for creating a petition                                                                            |
 | /u/me                         | Current User's page containing the petitions the user has created and the petitions the user has signed |
+| /u/:userid/edit               | User profile edit page
 | /petitions                    | List Featured, Popular, Recent petitions as well as victories                                           |
 | /search                       | Search for petitions                                                                                    |
 | /p/:petition-name             | Petition page, includes signature form, comments, petition details and link to updates                  |
